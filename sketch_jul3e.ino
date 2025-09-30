@@ -10,7 +10,7 @@ TM1637Display LED_display(LED_DISP_CLK, LED_DISP_DIO);
 
 void setup() {
 rtc.begin();
-// rtc.setTime(BUILD_SEC, BUILD_MIN, BUILD_HOUR, BUILD_DAY, BUILD_MONTH, BUILD_YEAR);
+rtc.setTime(BUILD_SEC, BUILD_MIN, BUILD_HOUR, BUILD_DAY, BUILD_MONTH, BUILD_YEAR);
 pinMode(LDR_PIN, INPUT);
 LED_display.clear();
 LED_display.setDots(true);
